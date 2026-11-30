@@ -78,20 +78,30 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="791" height="708" alt="Screenshot 2026-11-30 at 12 59 48" src="https://github.com/user-attachments/assets/d3959057-87d5-4236-b318-4e9964d0cba6" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="609" height="800" alt="Screenshot 2026-11-30 at 13 02 06" src="https://github.com/user-attachments/assets/069225ad-47f7-434a-a072-f74eccac3999" />
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="604" height="588" alt="Screenshot 2026-11-30 at 13 03 06" src="https://github.com/user-attachments/assets/61e43d36-c8f3-4cd7-9b1b-ab8e0de2399c" />
+<img width="607" height="742" alt="Screenshot 2026-11-30 at 13 03 48" src="https://github.com/user-attachments/assets/676050aa-d28e-48cb-a444-8fd59fdfbb0d" />
+<img width="600" height="377" alt="Screenshot 2026-11-30 at 13 04 00" src="https://github.com/user-attachments/assets/69c173dd-306e-4643-bc81-52b75b7d22a7" />
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="607" height="621" alt="Screenshot 2026-11-30 at 13 05 00" src="https://github.com/user-attachments/assets/ee0620c7-057f-4a65-8cf3-fabb7175fbcb" />
+<img width="607" height="589" alt="Screenshot 2026-11-30 at 13 05 16" src="https://github.com/user-attachments/assets/cc531347-34aa-4293-9dcc-8bceed69d412" />
+<img width="604" height="605" alt="Screenshot 2026-11-30 at 13 05 26" src="https://github.com/user-attachments/assets/9baa3dd9-ff3c-4da6-bc55-ba6efa3b8660" />
+<img width="610" height="588" alt="Screenshot 2026-11-30 at 13 05 46" src="https://github.com/user-attachments/assets/a1635340-ebfb-410e-8d45-b6af6723f738" />
+<img width="608" height="613" alt="Screenshot 2026-11-30 at 13 05 56" src="https://github.com/user-attachments/assets/8dfb8e0b-38de-46d0-8949-98bd2124e92c" />
+<img width="600" height="575" alt="Screenshot 2026-11-30 at 13 10 00" src="https://github.com/user-attachments/assets/75cc48e2-f183-423f-bb92-597b2f2ffec5" />
+<img width="621" height="683" alt="Screenshot 2026-11-30 at 13 12 00" src="https://github.com/user-attachments/assets/caf18440-21f8-40ad-87da-9a8239779c73" />
+<img width="499" height="707" alt="Screenshot 2026-11-30 at 13 15 01" src="https://github.com/user-attachments/assets/a93d69f6-6665-4d66-b911-6f9b4cef10f0" />
+<img width="503" height="705" alt="Screenshot 2026-11-30 at 13 15 09" src="https://github.com/user-attachments/assets/64eead1c-22f0-42e3-85b2-3dda63726b6e" />
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi muito bom conhecer o harness Google Antigravity!
